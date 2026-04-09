@@ -1,0 +1,172 @@
+{
+  "metrics": [
+    {
+      "date": "2024-01-01",
+      "activation_rate": 78.5,
+      "dau_wau_ratio": 0.65,
+      "d1_retention": 82.3,
+      "d7_retention": 58.7,
+      "crash_rate": 0.8,
+      "api_latency_p95": 245,
+      "payment_success_rate": 98.2,
+      "support_tickets": 142,
+      "feature_adoption_rate": 12.3
+    },
+    {
+      "date": "2024-01-02",
+      "activation_rate": 79.2,
+      "dau_wau_ratio": 0.66,
+      "d1_retention": 81.9,
+      "d7_retention": 57.8,
+      "crash_rate": 0.9,
+      "api_latency_p95": 258,
+      "payment_success_rate": 98.5,
+      "support_tickets": 156,
+      "feature_adoption_rate": 14.1
+    },
+    {
+      "date": "2024-01-03",
+      "activation_rate": 77.8,
+      "dau_wau_ratio": 0.64,
+      "d1_retention": 80.5,
+      "d7_retention": 56.9,
+      "crash_rate": 1.2,
+      "api_latency_p95": 272,
+      "payment_success_rate": 97.8,
+      "support_tickets": 178,
+      "feature_adoption_rate": 15.7
+    },
+    {
+      "date": "2024-01-04",
+      "activation_rate": 76.9,
+      "dau_wau_ratio": 0.63,
+      "d1_retention": 79.8,
+      "d7_retention": 55.4,
+      "crash_rate": 1.5,
+      "api_latency_p95": 289,
+      "payment_success_rate": 97.2,
+      "support_tickets": 195,
+      "feature_adoption_rate": 17.2
+    },
+    {
+      "date": "2024-01-05",
+      "activation_rate": 75.5,
+      "dau_wau_ratio": 0.61,
+      "d1_retention": 78.9,
+      "d7_retention": 54.1,
+      "crash_rate": 1.8,
+      "api_latency_p95": 305,
+      "payment_success_rate": 96.8,
+      "support_tickets": 218,
+      "feature_adoption_rate": 18.9
+    },
+    {
+      "date": "2024-01-06",
+      "activation_rate": 74.8,
+      "dau_wau_ratio": 0.59,
+      "d1_retention": 77.6,
+      "d7_retention": 53.2,
+      "crash_rate": 2.1,
+      "api_latency_p95": 318,
+      "payment_success_rate": 96.3,
+      "support_tickets": 234,
+      "feature_adoption_rate": 20.5
+    },
+    {
+      "date": "2024-01-07",
+      "activation_rate": 73.9,
+      "dau_wau_ratio": 0.58,
+      "d1_retention": 76.8,
+      "d7_retention": 52.5,
+      "crash_rate": 2.3,
+      "api_latency_p95": 332,
+      "payment_success_rate": 95.9,
+      "support_tickets": 247,
+      "feature_adoption_rate": 21.8
+    },
+    {
+      "date": "2024-01-08",
+      "activation_rate": 73.2,
+      "dau_wau_ratio": 0.57,
+      "d1_retention": 75.9,
+      "d7_retention": 51.8,
+      "crash_rate": 2.6,
+      "api_latency_p95": 345,
+      "payment_success_rate": 95.4,
+      "support_tickets": 265,
+      "feature_adoption_rate": 23.1
+    },
+    {
+      "date": "2024-01-09",
+      "activation_rate": 72.4,
+      "dau_wau_ratio": 0.56,
+      "d1_retention": 75.1,
+      "d7_retention": 51.0,
+      "crash_rate": 2.9,
+      "api_latency_p95": 358,
+      "payment_success_rate": 94.9,
+      "support_tickets": 281,
+      "feature_adoption_rate": 24.6
+    },
+    {
+      "date": "2024-01-10",
+      "activation_rate": 71.8,
+      "dau_wau_ratio": 0.55,
+      "d1_retention": 74.3,
+      "d7_retention": 50.3,
+      "crash_rate": 3.2,
+      "api_latency_p95": 372,
+      "payment_success_rate": 94.5,
+      "support_tickets": 298,
+      "feature_adoption_rate": 26.2
+    },
+    {
+      "date": "2024-01-11",
+      "activation_rate": 71.1,
+      "dau_wau_ratio": 0.54,
+      "d1_retention": 73.7,
+      "d7_retention": 49.8,
+      "crash_rate": 3.4,
+      "api_latency_p95": 385,
+      "payment_success_rate": 94.1,
+      "support_tickets": 312,
+      "feature_adoption_rate": 27.8
+    },
+    {
+      "date": "2024-01-12",
+      "activation_rate": 70.5,
+      "dau_wau_ratio": 0.53,
+      "d1_retention": 72.9,
+      "d7_retention": 49.1,
+      "crash_rate": 3.7,
+      "api_latency_p95": 398,
+      "payment_success_rate": 93.7,
+      "support_tickets": 329,
+      "feature_adoption_rate": 29.3
+    },
+    {
+      "date": "2024-01-13",
+      "activation_rate": 69.8,
+      "dau_wau_ratio": 0.52,
+      "d1_retention": 72.2,
+      "d7_retention": 48.5,
+      "crash_rate": 4.0,
+      "api_latency_p95": 412,
+      "payment_success_rate": 93.2,
+      "support_tickets": 345,
+      "feature_adoption_rate": 30.9
+    },
+    {
+      "date": "2024-01-14",
+      "activation_rate": 69.2,
+      "dau_wau_ratio": 0.51,
+      "d1_retention": 71.5,
+      "d7_retention": 47.9,
+      "crash_rate": 4.3,
+      "api_latency_p95": 425,
+      "payment_success_rate": 92.8,
+      "support_tickets": 362,
+      "feature_adoption_rate": 32.4
+    }
+  ]
+}

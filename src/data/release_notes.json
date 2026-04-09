@@ -1,0 +1,43 @@
+{
+  "release": {
+    "version": "2.5.0",
+    "date": "2024-01-08",
+    "title": "Advanced Analytics Dashboard",
+    "description": "Enterprise analytics with real-time visualization.",
+    "features": [
+      {
+        "name": "Real-time Analytics",
+        "category": "core"
+      },
+      {
+        "name": "Custom Report Builder",
+        "category": "core"
+      },
+      {
+        "name": "Advanced Filtering",
+        "category": "enhancement"
+      },
+      {
+        "name": "Export Capabilities",
+        "category": "enhancement"
+      }
+    ],
+    "known_issues": [
+      {
+        "issue": "Minor rendering delay on large datasets",
+        "severity": "low"
+      },
+      {
+        "issue": "Dashboard loading time with complex filters",
+        "severity": "medium"
+      }
+    ],
+    "target_metrics": {
+      "feature_adoption_rate": 25.0,
+      "d1_retention": 75.0,
+      "d7_retention": 50.0,
+      "crash_rate_threshold": 2.0,
+      "api_latency_p95_threshold": 300
+    }
+  }
+}

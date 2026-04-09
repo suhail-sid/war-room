@@ -1,0 +1,324 @@
+{
+  "feedback": [
+    {
+      "id": 1,
+      "date": "2024-01-10",
+      "user_id": "user_1234",
+      "rating": 5,
+      "comment": "Love the new analytics dashboard! The visualizations are really helpful.",
+      "sentiment": "positive"
+    },
+    {
+      "id": 2,
+      "date": "2024-01-10",
+      "user_id": "user_1235",
+      "rating": 2,
+      "comment": "App has been crashing frequently since the update.",
+      "sentiment": "negative"
+    },
+    {
+      "id": 3,
+      "date": "2024-01-10",
+      "user_id": "user_1236",
+      "rating": 1,
+      "comment": "Slow loading times are killing productivity.",
+      "sentiment": "negative"
+    },
+    {
+      "id": 4,
+      "date": "2024-01-10",
+      "user_id": "user_1237",
+      "rating": 4,
+      "comment": "New features are great, but UI is confusing.",
+      "sentiment": "neutral"
+    },
+    {
+      "id": 5,
+      "date": "2024-01-11",
+      "user_id": "user_1238",
+      "rating": 5,
+      "comment": "Amazing update! Exactly what I needed.",
+      "sentiment": "positive"
+    },
+    {
+      "id": 6,
+      "date": "2024-01-11",
+      "user_id": "user_1239",
+      "rating": 2,
+      "comment": "Dashboard is slow to load with large datasets.",
+      "sentiment": "negative"
+    },
+    {
+      "id": 7,
+      "date": "2024-01-11",
+      "user_id": "user_1240",
+      "rating": 1,
+      "comment": "Constant crashes! Can't use reliably.",
+      "sentiment": "negative"
+    },
+    {
+      "id": 8,
+      "date": "2024-01-11",
+      "user_id": "user_1241",
+      "rating": 3,
+      "comment": "Confusing UI - where did shortcuts go?",
+      "sentiment": "neutral"
+    },
+    {
+      "id": 9,
+      "date": "2024-01-12",
+      "user_id": "user_1242",
+      "rating": 4,
+      "comment": "Love analytics! But fix loading speed.",
+      "sentiment": "neutral"
+    },
+    {
+      "id": 10,
+      "date": "2024-01-12",
+      "user_id": "user_1243",
+      "rating": 5,
+      "comment": "Best feature release yet!",
+      "sentiment": "positive"
+    },
+    {
+      "id": 11,
+      "date": "2024-01-12",
+      "user_id": "user_1244",
+      "rating": 5,
+      "comment": "Love the new analytics dashboard! The visualizations are really helpful.",
+      "sentiment": "positive"
+    },
+    {
+      "id": 12,
+      "date": "2024-01-12",
+      "user_id": "user_1245",
+      "rating": 2,
+      "comment": "App has been crashing frequently since the update.",
+      "sentiment": "negative"
+    },
+    {
+      "id": 13,
+      "date": "2024-01-13",
+      "user_id": "user_1246",
+      "rating": 1,
+      "comment": "Slow loading times are killing productivity.",
+      "sentiment": "negative"
+    },
+    {
+      "id": 14,
+      "date": "2024-01-13",
+      "user_id": "user_1247",
+      "rating": 4,
+      "comment": "New features are great, but UI is confusing.",
+      "sentiment": "neutral"
+    },
+    {
+      "id": 15,
+      "date": "2024-01-13",
+      "user_id": "user_1248",
+      "rating": 5,
+      "comment": "Amazing update! Exactly what I needed.",
+      "sentiment": "positive"
+    },
+    {
+      "id": 16,
+      "date": "2024-01-13",
+      "user_id": "user_1249",
+      "rating": 2,
+      "comment": "Dashboard is slow to load with large datasets.",
+      "sentiment": "negative"
+    },
+    {
+      "id": 17,
+      "date": "2024-01-14",
+      "user_id": "user_1250",
+      "rating": 1,
+      "comment": "Constant crashes! Can't use reliably.",
+      "sentiment": "negative"
+    },
+    {
+      "id": 18,
+      "date": "2024-01-14",
+      "user_id": "user_1251",
+      "rating": 3,
+      "comment": "Confusing UI - where did shortcuts go?",
+      "sentiment": "neutral"
+    },
+    {
+      "id": 19,
+      "date": "2024-01-14",
+      "user_id": "user_1252",
+      "rating": 4,
+      "comment": "Love analytics! But fix loading speed.",
+      "sentiment": "neutral"
+    },
+    {
+      "id": 20,
+      "date": "2024-01-14",
+      "user_id": "user_1253",
+      "rating": 5,
+      "comment": "Best feature release yet!",
+      "sentiment": "positive"
+    },
+    {
+      "id": 21,
+      "date": "2024-01-15",
+      "user_id": "user_1254",
+      "rating": 5,
+      "comment": "Love the new analytics dashboard! The visualizations are really helpful.",
+      "sentiment": "positive"
+    },
+    {
+      "id": 22,
+      "date": "2024-01-15",
+      "user_id": "user_1255",
+      "rating": 2,
+      "comment": "App has been crashing frequently since the update.",
+      "sentiment": "negative"
+    },
+    {
+      "id": 23,
+      "date": "2024-01-15",
+      "user_id": "user_1256",
+      "rating": 1,
+      "comment": "Slow loading times are killing productivity.",
+      "sentiment": "negative"
+    },
+    {
+      "id": 24,
+      "date": "2024-01-15",
+      "user_id": "user_1257",
+      "rating": 4,
+      "comment": "New features are great, but UI is confusing.",
+      "sentiment": "neutral"
+    },
+    {
+      "id": 25,
+      "date": "2024-01-16",
+      "user_id": "user_1258",
+      "rating": 5,
+      "comment": "Amazing update! Exactly what I needed.",
+      "sentiment": "positive"
+    },
+    {
+      "id": 26,
+      "date": "2024-01-16",
+      "user_id": "user_1259",
+      "rating": 2,
+      "comment": "Dashboard is slow to load with large datasets.",
+      "sentiment": "negative"
+    },
+    {
+      "id": 27,
+      "date": "2024-01-16",
+      "user_id": "user_1260",
+      "rating": 1,
+      "comment": "Constant crashes! Can't use reliably.",
+      "sentiment": "negative"
+    },
+    {
+      "id": 28,
+      "date": "2024-01-16",
+      "user_id": "user_1261",
+      "rating": 3,
+      "comment": "Confusing UI - where did shortcuts go?",
+      "sentiment": "neutral"
+    },
+    {
+      "id": 29,
+      "date": "2024-01-17",
+      "user_id": "user_1262",
+      "rating": 4,
+      "comment": "Love analytics! But fix loading speed.",
+      "sentiment": "neutral"
+    },
+    {
+      "id": 30,
+      "date": "2024-01-17",
+      "user_id": "user_1263",
+      "rating": 5,
+      "comment": "Best feature release yet!",
+      "sentiment": "positive"
+    },
+    {
+      "id": 31,
+      "date": "2024-01-17",
+      "user_id": "user_1264",
+      "rating": 5,
+      "comment": "Love the new analytics dashboard! The visualizations are really helpful.",
+      "sentiment": "positive"
+    },
+    {
+      "id": 32,
+      "date": "2024-01-17",
+      "user_id": "user_1265",
+      "rating": 2,
+      "comment": "App has been crashing frequently since the update.",
+      "sentiment": "negative"
+    },
+    {
+      "id": 33,
+      "date": "2024-01-18",
+      "user_id": "user_1266",
+      "rating": 1,
+      "comment": "Slow loading times are killing productivity.",
+      "sentiment": "negative"
+    },
+    {
+      "id": 34,
+      "date": "2024-01-18",
+      "user_id": "user_1267",
+      "rating": 4,
+      "comment": "New features are great, but UI is confusing.",
+      "sentiment": "neutral"
+    },
+    {
+      "id": 35,
+      "date": "2024-01-18",
+      "user_id": "user_1268",
+      "rating": 5,
+      "comment": "Amazing update! Exactly what I needed.",
+      "sentiment": "positive"
+    },
+    {
+      "id": 36,
+      "date": "2024-01-18",
+      "user_id": "user_1269",
+      "rating": 2,
+      "comment": "Dashboard is slow to load with large datasets.",
+      "sentiment": "negative"
+    },
+    {
+      "id": 37,
+      "date": "2024-01-19",
+      "user_id": "user_1270",
+      "rating": 1,
+      "comment": "Constant crashes! Can't use reliably.",
+      "sentiment": "negative"
+    },
+    {
+      "id": 38,
+      "date": "2024-01-19",
+      "user_id": "user_1271",
+      "rating": 3,
+      "comment": "Confusing UI - where did shortcuts go?",
+      "sentiment": "neutral"
+    },
+    {
+      "id": 39,
+      "date": "2024-01-19",
+      "user_id": "user_1272",
+      "rating": 4,
+      "comment": "Love analytics! But fix loading speed.",
+      "sentiment": "neutral"
+    },
+    {
+      "id": 40,
+      "date": "2024-01-19",
+      "user_id": "user_1273",
+      "rating": 5,
+      "comment": "Best feature release yet!",
+      "sentiment": "positive"
+    }
+  ]
+}
